@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>挡身份 — 隐私政策</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+        line-height: 1.6;
+        max-width: 42rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        color: #1a1a1a;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin-top: 1.75rem;
+      }
+      .muted {
+        color: #555;
+        font-size: 0.9rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>挡身份（浏览器扩展）隐私政策</h1>
+    <p class="muted">生效日期：2026-05-16 · 最后更新：2026-05-16</p>
+
+    <p>
+      本扩展由独立开发者发布（下称「我们」）。使用本扩展即表示你理解并同意本政策。若你不同意，请勿安装或使用本扩展。
+    </p>
+
+    <h2>1. 我们收集哪些信息？</h2>
+    <p>
+      <strong>我们不运营用于收集用户数据的服务器。</strong>本扩展不会将你的网站浏览记录、账号密码、聊天内容等上传到开发者控制的云端。
+    </p>
+    <p>为提供「挡身份」功能，扩展会在你<strong>本机</strong>使用 Chrome 提供的 <code>chrome.storage.local</code> 存储以下由<strong>你主动产生</strong>的数据：</p>
+    <ul>
+      <li>各网站域名下的遮罩配置（例如遮罩位置、大小、颜色、不透明度、顶栏折叠状态等）。</li>
+    </ul>
+    <p>上述数据仅保存在你的浏览器中，用于下次在同一网站打开遮罩时恢复布局。</p>
+
+    <h2>2. 我们何时访问网页？</h2>
+    <p>
+      本扩展<strong>不会</strong>在后台自动读取所有网页。仅当你<strong>点击扩展图标</strong>时，才会对<strong>当前标签页</strong>注入遮罩界面脚本与样式；当你关闭遮罩或关闭标签页后，不再持续访问该页面内容。
+    </p>
+
+    <h2>3. 权限说明</h2>
+    <ul>
+      <li><strong>storage</strong>：在本地保存你的遮罩设置。</li>
+      <li><strong>activeTab</strong>：在你点击图标时，临时关联当前标签页以注入界面。</li>
+      <li><strong>scripting</strong>：将扩展包内的脚本注入当前页面以显示遮罩层。</li>
+      <li><strong>web_accessible_resources</strong>：允许页面上下文加载扩展包内的静态样式文件（<code>overlay.css</code>），用于绘制遮罩外观；不包含远程可执行代码。</li>
+    </ul>
+
+    <h2>4. 第三方与数据分析</h2>
+    <p>本扩展<strong>不嵌入</strong> Google Analytics 等第三方追踪；不向广告商出售或共享你的个人信息。</p>
+
+    <h2>5. 儿童</h2>
+    <p>本扩展不面向 13 岁以下儿童收集信息。若你为监护人并认为孩子向我们提供了信息，请通过下方联系方式与我们联系。</p>
+
+    <h2>6. 你的选择与删除数据</h2>
+    <p>你可随时在 Chrome 中卸载本扩展，或通过 Chrome 的扩展管理清除本扩展的存储数据，以删除本地保存的遮罩配置。</p>
+
+    <h2>7. 政策变更</h2>
+    <p>若本政策有重大变更，我们将在本页面更新「最后更新」日期。请不定期查阅。</p>
+
+    <h2>8. 联系方式</h2>
+    <p>
+      如有隐私相关问题，请联系：<strong>请替换为你的邮箱</strong>（例如 <code>you@example.com</code>）。
+    </p>
+    <p class="muted">
+      发布到 Chrome 网上应用店前，请将本节邮箱改为真实地址；若本 HTML 托管在 GitHub Pages，商店「隐私政策」字段填写该页面的完整 HTTPS URL。
+    </p>
+  </body>
+</html>
